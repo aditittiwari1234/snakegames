@@ -43,8 +43,5 @@ Open `index.html` in a modern web browser (Chrome, Firefox, Edge, Safari) to pla
 ## Contributing
 Contributions are welcome. Open an issue to discuss new features or bug fixes, then send a pull request with clear changes and a short description.
 
-## License
-Consider adding a LICENSE file (MIT is a common choice for small projects).
-
 ## Contact
 Open an issue on this repository if you need help or want to suggest changes.
